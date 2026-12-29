@@ -1,0 +1,6 @@
+{
+  "name": "SIM-PKA Dolokgede",
+  "description": "Aplikasi pemerintahan desa (Siskeudes-friendly) untuk manajemen RAB, Termin, RPD, pencairan Tunai/Non-Tunai, dan otomatisasi 14 dokumen SPJ pengadaan barang/jasa Desa Dolokgede terintegrasi Google Apps Script & Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
